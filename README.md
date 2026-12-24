@@ -58,6 +58,10 @@ Meu objetivo é criar soluções úteis, confiáveis e fáceis de manter.
 
 </details>
 
+## Contribution calendar
+
+<a href="https://github.com/FabioAugusto008#js-contribution-activity"><img src="./contributions.svg" width="100%" alt="Animated GitHub contribution calendar showing real public contributions over the past year." /></a>
+
 <div align="center">
 
 <img src="./footer.svg" width="100%" alt="Build what matters. Keep learning. Keep improving." />
