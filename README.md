@@ -6,12 +6,22 @@
 [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-142b47?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/)
 
 </div>
+<br />
+
+---
+
+<br />
 
 ## About me
 
 I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the Technical Program in Systems Development at ETEC Prof. José Sant'Ana de Castro, Brazil. I work across full-stack and mobile development, with a strong interest in backend engineering, systems integration and applied AI.
 
 <img src="./identity.svg" width="100%" alt="Engineering focus: backend and databases; web and mobile applications; applied AI and real-time computer vision." />
+<br />
+
+---
+
+<br />
 
 ## Technical toolkit
 
@@ -22,6 +32,11 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 <img alt="PHP, Python, Node.js, MySQL, JavaScript, TypeScript, React, Docker, Git and Linux" src="https://skillicons.dev/icons?i=php,python,nodejs,mysql,js,ts,react,docker,git,linux&amp;theme=dark&amp;perline=10" />
 
 </div>
+<br />
+
+---
+
+<br />
 
 ## Selected projects
 
@@ -34,6 +49,11 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 <img src="./little-rio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
 
 **More work:** [Lord Vikings](https://github.com/FabioAugusto008/Lord_vikings) — online scheduling and admin dashboard · [Humor Tracker](https://github.com/FabioAugusto008/humor-tracker) — React Native mood journal · [Portfolio](https://github.com/FabioAugusto008/portfolio) — responsive project showcase.
+<br />
+
+---
+
+<br />
 
 ## Engineering approach
 
@@ -42,10 +62,17 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 - **Backend and persistence:** business rules, data validation and database consistency.
 - **API integration:** authentication, HTTP contracts, network failures and error handling.
 - **Software quality:** test real workflows, investigate edge cases and keep technical documentation up to date.
+<br />
+
+---
+
+<br />
 
 ## Recognition and education
 
 <img src="./recognition.svg" width="100%" alt="2025: AgroVision second place at the Academic Robotics Hackathon, CRT-SP recognition and I SIRGTEC presentation. 2026: EstudAI presented at II SIRGTEC and regional meeting, EXPOTIN Vision capstone, technical Systems Development program completed." />
+
+<br />
 
 <details>
 <summary><strong>Sobre mim — Português (Brasil)</strong></summary>
@@ -57,6 +84,11 @@ Atuo no desenvolvimento web e mobile, com foco crescente em backend, APIs REST, 
 Meu objetivo é criar soluções úteis, confiáveis e fáceis de manter.
 
 </details>
+<br />
+
+---
+
+<br />
 
 <div align="center">
 
