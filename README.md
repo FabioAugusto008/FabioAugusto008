@@ -68,7 +68,7 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 
 ## Recognition and education
 
-<img src="./recognition.svg" width="100%" alt="2025: AgroVision second place at the Academic Robotics Hackathon, CRT-SP recognition and I SIRGTEC presentation. 2026: EstudAI presented at II SIRGTEC and regional meeting, EXPOTIN Vision capstone, technical Systems Development program completed." />
+<img src="./recognition.svg" width="100%" alt="Milestones: 2025 — second place at the 8th Academic Robotics Hackathon, AgroVision accepted at I SIRGTEC and symposium participation. 2026 — EstudAI presented at II SIRGTEC and Polo Regional 12, software developer at Setor9, Cisco Digital Security Awareness certificate, EXPOTIN Vision capstone, technical Systems Development program completed. Fundação FAT — 120-hour database course completed." />
 
 <br />
 
