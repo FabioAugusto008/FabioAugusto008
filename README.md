@@ -44,7 +44,7 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 
 <a href="https://github.com/FabioAugusto008/vestibular"><img src="./estudai.svg" width="100%" alt="EstudAI — Personalized study routines, exercises, simulations and progress tracking with AI-assisted planning and review. Technologies: PHP   MySQL   JavaScript   PWA 2026  /  II SIRGTEC · PUBLIC ALPHA" /></a>
 
-<a href="https://fabio-augusto-dev.netlify.app/"><img src="./agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
+<a href="https://agrovision-h2eh.onrender.com/"><img src="./agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
 
 <img src="./little-rio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
 
