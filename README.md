@@ -46,7 +46,7 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 
 <a href="https://agrovision-h2eh.onrender.com/"><img src="./agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
 
-<img src="./little-rio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
+<a><img src="./little-rio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" /></a>
 
 **More work:** [Lord Vikings](https://github.com/FabioAugusto008/Lord_vikings) — online scheduling and admin dashboard · [Humor Tracker](https://github.com/FabioAugusto008/humor-tracker) — React Native mood journal · [Portfolio](https://github.com/FabioAugusto008/portfolio) — responsive project showcase.
 <br />
