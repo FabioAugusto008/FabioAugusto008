@@ -25,13 +25,13 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 
 ## Selected projects
 
-<a href="https://github.com/jotave1310/TCC"><img src="./project-expotin.svg" width="100%" alt="EXPOTIN Vision — People-flow monitoring without identification. Live camera streaming, object detection, tracking and a real-time analytics dashboard. Technologies: Python   FastAPI   YOLO   ONNX   WebSocket 2026  /  COLLABORATIVE PROJECT" /></a>
+<a href="https://github.com/jotave1310/TCC"><img src="./expotin-vision.svg" width="100%" alt="EXPOTIN Vision — People-flow monitoring without identification. Live camera streaming, object detection, tracking and a real-time analytics dashboard. Technologies: Python   FastAPI   YOLO   ONNX   WebSocket 2026  /  COLLABORATIVE PROJECT" /></a>
 
-<a href="https://github.com/FabioAugusto008/vestibular"><img src="./project-estudai.svg" width="100%" alt="EstudAI — Personalized study routines, exercises, simulations and progress tracking with AI-assisted planning and review. Technologies: PHP   MySQL   JavaScript   PWA 2026  /  II SIRGTEC · PUBLIC ALPHA" /></a>
+<a href="https://github.com/FabioAugusto008/vestibular"><img src="./estudai.svg" width="100%" alt="EstudAI — Personalized study routines, exercises, simulations and progress tracking with AI-assisted planning and review. Technologies: PHP   MySQL   JavaScript   PWA 2026  /  II SIRGTEC · PUBLIC ALPHA" /></a>
 
-<a href="https://fabio-augusto-dev.netlify.app/"><img src="./project-agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
+<a href="https://fabio-augusto-dev.netlify.app/"><img src="./agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
 
-<img src="./project-littlerio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
+<img src="./little-rio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
 
 **More work:** [Lord Vikings](https://github.com/FabioAugusto008/Lord_vikings) — online scheduling and admin dashboard · [Humor Tracker](https://github.com/FabioAugusto008/humor-tracker) — React Native mood journal · [Portfolio](https://github.com/FabioAugusto008/portfolio) — responsive project showcase.
 
@@ -45,7 +45,7 @@ I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the
 
 ## Recognition and education
 
-<img src="./milestones.svg" width="100%" alt="2025: AgroVision second place at the Academic Robotics Hackathon, CRT-SP recognition and I SIRGTEC presentation. 2026: EstudAI presented at II SIRGTEC and regional meeting, EXPOTIN Vision capstone, technical Systems Development program completed." />
+<img src="./recognition.svg" width="100%" alt="2025: AgroVision second place at the Academic Robotics Hackathon, CRT-SP recognition and I SIRGTEC presentation. 2026: EstudAI presented at II SIRGTEC and regional meeting, EXPOTIN Vision capstone, technical Systems Development program completed." />
 
 <details>
 <summary><strong>Sobre mim — Português (Brasil)</strong></summary>
