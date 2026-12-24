@@ -1,185 +1,51 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Fabio Augusto — Software Developer. Full Stack, Mobile and Backend. Web and mobile clients connected to APIs, data and AI." />
+<img src="./banner.svg" width="100%" alt="Fabio Augusto — Software Developer. Full Stack, Mobile and Backend. Animated architecture connecting web, mobile, APIs, data and AI." />
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0e302d?style=for-the-badge&logo=netlify&logoColor=3ce6b5)](https://fabio-augusto-dev.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-142b47?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/)
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-0e302d?style=for-the-badge&logo=netlify&logoColor=3ce6b5)](https://fabio-augusto-dev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-142b47?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/)
 
 </div>
 
 ## About me
 
-I'm Fabio Augusto, a **software developer at Setor9** and a graduate of the Technical Program in Systems Development at ETEC Prof. José Sant'Ana de Castro, Brazil.
+I'm **Fábio Augusto**, a software developer at **Setor9** and a graduate of the Technical Program in Systems Development at ETEC Prof. José Sant'Ana de Castro, Brazil. I work across full-stack and mobile development, with a strong interest in backend engineering, systems integration and applied AI.
 
-I work across web and mobile applications, with a growing focus on backend engineering, API design, data persistence and software quality. I also build projects using artificial intelligence and computer vision.
-
-My approach is to understand the problem, implement a maintainable solution, validate its behavior and document decisions so that others can build on the work.
-
-- **Currently:** developing web and mobile software, integrating REST APIs and improving application reliability.
-- **Engineering interests:** backend architecture, database design, systems integration, computer vision and applied AI.
-- **Based in:** São Paulo, Brazil.
+<img src="./identity.svg" width="100%" alt="Engineering focus: backend and databases; web and mobile applications; applied AI and real-time computer vision." />
 
 ## Technical toolkit
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="./stack.svg" width="100%" alt="Backend: PHP, Python, Node.js, REST APIs, MVC, FastAPI, MySQL, MariaDB and SQL. Web and mobile: JavaScript, TypeScript, React, React Native, Expo, HTML, CSS, Vite. AI: OpenCV, YOLO, ONNX, NumPy, LLM integrations, WebSocket. Infrastructure: Docker, Linux, Nginx, Git, GitHub, Postman, testing and documentation." />
 
-**Backend & databases**
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,python,nodejs,mysql,sqlite&theme=dark" alt="PHP, Python, Node.js, MySQL and SQLite" />
+<img alt="PHP, Python, Node.js, MySQL, JavaScript, TypeScript, React, Docker, Git and Linux" src="https://skillicons.dev/icons?i=php,python,nodejs,mysql,js,ts,react,docker,git,linux&amp;theme=dark&amp;perline=10" />
 
-PHP · Python · Node.js · SQL  
-REST APIs · MVC · MySQL/MariaDB · FastAPI
+</div>
 
-</td>
-<td width="50%" valign="top">
+## Selected projects
 
-**Web & mobile**
+<a href="https://github.com/jotave1310/TCC"><img src="./project-expotin.svg" width="100%" alt="EXPOTIN Vision — People-flow monitoring without identification. Live camera streaming, object detection, tracking and a real-time analytics dashboard. Technologies: Python   FastAPI   YOLO   ONNX   WebSocket 2026  /  COLLABORATIVE PROJECT" /></a>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,html,css&theme=dark" alt="JavaScript, TypeScript, React, HTML and CSS" />
+<a href="https://github.com/FabioAugusto008/vestibular"><img src="./project-estudai.svg" width="100%" alt="EstudAI — Personalized study routines, exercises, simulations and progress tracking with AI-assisted planning and review. Technologies: PHP   MySQL   JavaScript   PWA 2026  /  II SIRGTEC · PUBLIC ALPHA" /></a>
 
-JavaScript · TypeScript · React  
-React Native / Expo · HTML/CSS · Vite
+<a href="https://fabio-augusto-dev.netlify.app/"><img src="./project-agrovision.svg" width="100%" alt="AgroVision — Computer vision to identify crop pests and diseases, designed to support small agricultural producers. Technologies: Python   Computer vision   AI 2025  /  2ND PLACE · ROBOTICS HACKATHON" /></a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<img src="./project-littlerio.svg" width="100%" alt="Little Rio — Business management interface and mobile app. API integration, application workflows, testing and technical documentation. Technologies: PHP MVC   React Native   Expo   REST APIs PROFESSIONAL WORK  /  PRIVATE SOURCE" />
 
-**Infrastructure & quality**
+**More work:** [Lord Vikings](https://github.com/FabioAugusto008/Lord_vikings) — online scheduling and admin dashboard · [Humor Tracker](https://github.com/FabioAugusto008/humor-tracker) — React Native mood journal · [Portfolio](https://github.com/FabioAugusto008/portfolio) — responsive project showcase.
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,postman&theme=dark" alt="Docker, Git, GitHub, Linux, Nginx and Postman" />
+## Engineering approach
 
-Docker Compose · Git · Linux · Nginx  
-Postman · Testing · Technical documentation
+<img src="./workflow.svg" width="100%" alt="Engineering approach: understand requirements, design interfaces and data, build, validate behavior, document decisions and use feedback to improve." />
 
-</td>
-<td width="50%" valign="top">
+- **Backend and persistence:** business rules, data validation and database consistency.
+- **API integration:** authentication, HTTP contracts, network failures and error handling.
+- **Software quality:** test real workflows, investigate edge cases and keep technical documentation up to date.
 
-**Applied AI & computer vision**
+## Recognition and education
 
-<img src="https://skillicons.dev/icons?i=python,opencv&theme=dark" alt="Python and OpenCV" />
-
-OpenCV · YOLO / ONNX · NumPy  
-LLM integrations · Real-time WebSocket systems
-
-</td>
-</tr>
-</table>
-
-## Selected engineering projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [EXPOTIN Vision](https://github.com/jotave1310/TCC)
-
-**Computer vision · Real-time analytics**
-
-Collaborative capstone project for monitoring people flow without identifying individuals. Camera clients stream frames over WebSocket to a FastAPI service for detection, tracking and analytics.
-
-`Python` `FastAPI` `OpenCV` `YOLO` `ONNX` `WebSocket`
-
-[View source and architecture →](https://github.com/jotave1310/TCC)
-
-</td>
-<td width="50%" valign="top">
-
-### [EstudAI](https://github.com/FabioAugusto008/vestibular)
-
-**Education · Full Stack · Applied AI**
-
-Study-planning platform designed around personalized routines, exercises, simulations and progress tracking, with AI-assisted planning and review. Public alpha project.
-
-`PHP` `MySQL` `JavaScript` `HTML/CSS` `PWA`
-
-[Explore the project →](https://github.com/FabioAugusto008/vestibular)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### AgroVision
-
-**Agriculture · Computer vision**
-
-Collaborative AI project for identifying crop pests and diseases, aimed at supporting small agricultural producers.
-
-**2nd place — Academic Robotics Hackathon, 2025.**
-
-`Python` `Computer Vision` `AI`
-
-[See project in my portfolio →](https://fabio-augusto-dev.netlify.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### Little Rio — Setor9
-
-**Professional experience · Web & mobile**
-
-Contributions to a business-facing management interface and a mobile application, involving API integration, application workflows, testing and documentation.
-
-`PHP MVC` `React Native` `Expo` `REST APIs`
-
-_Source code is private._
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Lord Vikings](https://github.com/FabioAugusto008/Lord_vikings)
-
-Online appointment scheduling and administrative tools for a barbershop.
-
-`PHP` `MySQL` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### [Humor Tracker](https://github.com/FabioAugusto008/humor-tracker)
-
-Mobile application for tracking daily mood with local persistence.
-
-`React Native` `Expo` `TypeScript`
-
-</td>
-</tr>
-</table>
-
-## How I approach software
-
-```mermaid
-flowchart LR
-    A[Understand requirements] --> B[Design interfaces and data]
-    B --> C[Implement]
-    C --> D[Validate behavior]
-    D --> E[Document and improve]
-    E -. feedback .-> A
-```
-
-| Engineering practice | What it means in my work |
-| :--- | :--- |
-| API integration | Handle HTTP contracts, authentication, errors and data validation. |
-| Backend & persistence | Organize business rules, database relationships and data consistency. |
-| Application reliability | Test real workflows, handle edge cases and investigate failures. |
-| Maintainability | Use version control, clear code and technical documentation. |
-
-## Recognition & education
-
-- **2026** — Technical Program in Systems Development, ETEC Prof. José Sant'Ana de Castro — completed.
-- **2026** — EXPOTIN Vision capstone project; EstudAI presented at II SIRGTEC and the regional meeting of Polo Regional 12.
-- **2025** — AgroVision: 2nd place in the Academic Robotics Hackathon, CRT-SP recognition and presentation at I SIRGTEC.
-
-## GitHub activity
-
-[View my contribution history and recent activity →](https://github.com/FabioAugusto008#js-contribution-activity)
-
-<sub>Public GitHub activity does not represent all of my professional work.</sub>
+<img src="./milestones.svg" width="100%" alt="2025: AgroVision second place at the Academic Robotics Hackathon, CRT-SP recognition and I SIRGTEC presentation. 2026: EstudAI presented at II SIRGTEC and regional meeting, EXPOTIN Vision capstone, technical Systems Development program completed." />
 
 <details>
 <summary><strong>Sobre mim — Português (Brasil)</strong></summary>
@@ -188,17 +54,18 @@ Sou Fábio Augusto, desenvolvedor de software na Setor9 e técnico em Desenvolvi
 
 Atuo no desenvolvimento web e mobile, com foco crescente em backend, APIs REST, bancos de dados, testes e documentação. Também desenvolvo projetos com inteligência artificial e visão computacional, como EXPOTIN Vision, EstudAI e AgroVision.
 
-Meu objetivo é construir soluções úteis, confiáveis e fáceis de manter.
-
-[Portfólio](https://fabio-augusto-dev.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/)
+Meu objetivo é criar soluções úteis, confiáveis e fáceis de manter.
 
 </details>
 
----
-
 <div align="center">
 
-**Let's connect.**  
-[Portfolio](https://fabio-augusto-dev.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/) · [GitHub repositories](https://github.com/FabioAugusto008?tab=repositories)
+<img src="./footer.svg" width="100%" alt="Build what matters. Keep learning. Keep improving." />
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0e302d?style=for-the-badge&logo=netlify&logoColor=3ce6b5)](https://fabio-augusto-dev.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-142b47?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/f%C3%A1bio-augusto-carvalho-48b979373/)
+[![GitHub](https://img.shields.io/badge/GITHUB_ACTIVITY-101e2d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FabioAugusto008#js-contribution-activity)
+
+<sub>Public GitHub activity does not reflect all of my professional contributions.</sub>
 
 </div>
